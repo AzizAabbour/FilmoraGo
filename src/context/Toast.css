@@ -1,0 +1,57 @@
+.rf-toast-viewport {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 340px;
+  max-width: calc(100vw - 32px);
+  z-index: 10000;
+  list-style: none;
+}
+
+.rf-toast-root {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--accent-gold);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  animation: fadeIn 0.25s ease;
+}
+
+.rf-toast-icon {
+  color: var(--accent-gold);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.rf-toast-content {
+  flex: 1;
+}
+
+.rf-toast-title {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.rf-toast-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.rf-toast-close {
+  color: var(--text-muted);
+  padding: 4px;
+  border-radius: 4px;
+}
+
+.rf-toast-close:hover {
+  color: var(--text-primary);
+  background: var(--bg-tertiary);
+}

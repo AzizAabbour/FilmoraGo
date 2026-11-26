@@ -1,0 +1,48 @@
+.rf-catalog-page {
+  padding-top: 40px;
+}
+
+.rf-catalog-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.rf-catalog-selects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.rf-select {
+  padding: 11px 16px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.rf-select:focus {
+  outline: none;
+  border-color: var(--accent-gold);
+}
+
+.rf-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 48px;
+}
+
+.rf-page-info {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--accent-cream);
+}

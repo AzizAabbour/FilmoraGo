@@ -1,0 +1,37 @@
+.rf-skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.rf-skeleton-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.rf-skeleton-poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+}
+
+.rf-skeleton-body {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rf-skeleton-line {
+  height: 14px;
+  border-radius: 4px;
+}
+
+.rf-skeleton-line.lg {
+  width: 80%;
+}
+
+.rf-skeleton-line.sm {
+  width: 45%;
+}

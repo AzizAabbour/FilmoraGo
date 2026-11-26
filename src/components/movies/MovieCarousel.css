@@ -1,0 +1,50 @@
+.rf-carousel-section {
+  margin-top: 64px;
+}
+
+.rf-carousel-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.rf-carousel-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-strong);
+  color: var(--accent-cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.rf-carousel-btn:hover {
+  background-color: var(--accent-gold);
+  color: var(--text-dark);
+}
+
+.rf-carousel-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 12px;
+  scrollbar-width: none;
+}
+
+.rf-carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+.rf-carousel-item {
+  flex: 0 0 230px;
+  scroll-snap-align: start;
+}
+
+@media (max-width: 600px) {
+  .rf-carousel-item {
+    flex: 0 0 185px;
+  }
+}

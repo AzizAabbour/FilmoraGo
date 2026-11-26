@@ -1,0 +1,124 @@
+.rf-videos-page {
+  padding-top: 40px;
+}
+
+.rf-videos-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.rf-video-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rf-tab-btn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-secondary);
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  transition: all 0.2s ease;
+}
+
+.rf-tab-btn:hover,
+.rf-tab-btn.active {
+  border-color: var(--accent-gold);
+  background-color: var(--accent-gold);
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.rf-video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 24px;
+}
+
+.rf-video-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.28s ease, border-color 0.28s ease;
+}
+
+.rf-video-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-gold);
+}
+
+.rf-video-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.rf-video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rf-video-play-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(23, 21, 19, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+.rf-video-card:hover .rf-video-play-overlay {
+  background: rgba(23, 21, 19, 0.15);
+}
+
+.rf-play-circle {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background-color: rgba(197, 164, 109, 0.92);
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rf-video-body {
+  padding: 16px;
+}
+
+.rf-video-channel {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent-gold);
+}
+
+.rf-video-body h3 {
+  font-size: 1.05rem;
+  color: var(--accent-cream);
+  margin: 6px 0 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.rf-video-body p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

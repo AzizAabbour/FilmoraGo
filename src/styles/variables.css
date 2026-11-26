@@ -1,0 +1,39 @@
+:root {
+  /* Pro Minimal Black, Red & Pink Palette */
+  --bg-primary: #0B0B0D;
+  --bg-secondary: #141418;
+  --bg-tertiary: #1E1E24;
+  --bg-overlay: rgba(11, 11, 13, 0.9);
+
+  --accent-gold: #E50914;
+  --accent-gold-hover: #FF1F2D;
+  --accent-gold-muted: rgba(229, 9, 20, 0.16);
+
+  --accent-cream: #FFFFFF;
+  --accent-red: #FF4D8D;
+  --accent-red-hover: #FF6BA1;
+
+  --text-primary: #F5F5F7;
+  --text-muted: #9CA3AF;
+  --text-dark: #FFFFFF;
+
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 77, 141, 0.45);
+
+  /* Typography */
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1360px;
+  --nav-height: 72px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Shadows & Lighting */
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 24px rgba(229, 9, 20, 0.25);
+  --transition-smooth: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}

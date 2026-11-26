@@ -1,0 +1,44 @@
+.rf-state-box {
+  background-color: var(--bg-secondary);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 56px 24px;
+  text-align: center;
+  max-width: 540px;
+  margin: 40px auto;
+}
+
+.rf-state-box.error {
+  border-color: var(--accent-red);
+}
+
+.rf-state-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: var(--bg-tertiary);
+  color: var(--accent-gold);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.rf-state-box.error .rf-state-icon {
+  color: #e57373;
+}
+
+.rf-state-box h3 {
+  font-size: 1.4rem;
+  color: var(--accent-cream);
+  margin-bottom: 8px;
+}
+
+.rf-state-box p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.rf-state-action {
+  margin-top: 24px;
+}
